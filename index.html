@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>book marker</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+    <link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <div class="container pt-2">
+       <div class="header position-relative">
+                 <!-- <div class="header-background">.</div> -->
+
+        <h1 class="pb-3 ">Bookmarker</h1>
+       </div>
+        <hr>
+       <div class="form-title"> <i class="fa-solid fa-bookmark"></i>
+                    <h2>Bookmark your favorite sites </h2>
+                <i class="fa-solid fa-bookmark"></i></div>
+       
+
+        <div class="form-project  my-5 py-4">
+        
+        <div class="from-group mx-5">
+            <label class=" font-weight-bold" for=""><i class="fa-solid fa-book-bookmark text-dark"></i> Site Name</label>
+            <input type="text" id="name" class="form-control" placeholder="Bookmarke Name">
+        </div>
+        <div class="from-group mx-5">
+            <label class=" font-weight-bold" for=""><i class="fa-solid fa-link text-dark"></i> Site URL</label>
+            <input type="text" id="url" class="form-control" placeholder="Bookmarke URL">
+        </div>
+        <div class="form-btn text-center mt-3">
+            <button id="addBtn" disabled class="btn btn-primary ">Submit</button>
+        </div>
+            </div>
+            <input onclick="update(i)" type="text" onkeyup="search(this.value)" class="my-3 form-control" placeholder="search by Bookmarke name">
+            <div class="output">
+                <table class="table">
+                    <thead>
+                        <!-- <tr>
+                            <th></th>
+                            <th></th>
+                            <th></th>
+                            <th></th>
+                        </tr> -->
+                    </thead>
+                    <tbody id="tablebody">
+
+                    </tbody>
+                </table>
+            </div>
+            <hr>
+            <footer>
+                <h6 class="text-muted"></h6>
+            </footer>
+            </div>
+            <script src="js/bootstrap.bundle.min.js"></script>
+            <script src="js/main.js"></script>
+</body>
+</html>
